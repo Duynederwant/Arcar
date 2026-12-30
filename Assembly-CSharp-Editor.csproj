@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{9602CC23-03D8-549D-11E1-76A851EF7694}</ProjectGuid>
+    <ProjectGuid>{BBF65EB5-FAC8-893A-5E24-7F66B3FE5ED5}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp-Editor</AssemblyName>
@@ -757,11 +757,11 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.VersionHandler">
-      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@f995c62e2b92\Editor\ExternalDependencyManager\Editor\Google.VersionHandler.dll</HintPath>
+      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@e920de5c31ed\Editor\ExternalDependencyManager\Editor\Google.VersionHandler.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.PackageManagerResolver">
-      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@f995c62e2b92\Editor\ExternalDependencyManager\Editor\Google.PackageManagerResolver.dll</HintPath>
+      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@e920de5c31ed\Editor\ExternalDependencyManager\Editor\Google.PackageManagerResolver.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="unityplastic">
@@ -789,11 +789,11 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.IOSResolver">
-      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@f995c62e2b92\Editor\ExternalDependencyManager\Editor\Google.IOSResolver.dll</HintPath>
+      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@e920de5c31ed\Editor\ExternalDependencyManager\Editor\Google.IOSResolver.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.Protobuf">
-      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@f995c62e2b92\Editor\Scripts\Internal\Analytics\Google.Protobuf.dll</HintPath>
+      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@e920de5c31ed\Editor\Scripts\Internal\Analytics\Google.Protobuf.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.TextureAssets">
@@ -805,11 +805,11 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.VersionHandlerImpl">
-      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@f995c62e2b92\Editor\ExternalDependencyManager\Editor\Google.VersionHandlerImpl.dll</HintPath>
+      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@e920de5c31ed\Editor\ExternalDependencyManager\Editor\Google.VersionHandlerImpl.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Google.JarResolver">
-      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@f995c62e2b92\Editor\ExternalDependencyManager\Editor\Google.JarResolver.dll</HintPath>
+      <HintPath>Library\PackageCache\com.google.ar.core.arfoundation.extensions@e920de5c31ed\Editor\ExternalDependencyManager\Editor\Google.JarResolver.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.iOS.Extensions.Xcode">
@@ -1463,243 +1463,243 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Assembly-CSharp.csproj">
-      <Project>{1941BF33-4FE0-62C2-5EF7-5A0ED08EE2EE}</Project>
+      <Project>{E858B465-C226-C645-D156-D4A4C7E5BBA7}</Project>
       <Name>Assembly-CSharp</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARAnalytics.Editor.csproj">
-      <Project>{EACDA05A-B7A2-7CAD-1FE8-5BB0EC43C869}</Project>
+      <Project>{FD915A0A-3C23-C958-C055-F86C284316BA}</Project>
       <Name>Unity.XR.ARAnalytics.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.CoreUtils.Editor.csproj">
-      <Project>{48D0F599-495C-3C69-08A9-8B81C6DE50B2}</Project>
+      <Project>{B85D7B7B-2682-3480-5663-4C0E98C87195}</Project>
       <Name>Unity.XR.CoreUtils.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Management.csproj">
-      <Project>{F5D4C484-73E4-88B6-79DD-67183611E95B}</Project>
+      <Project>{374B34DA-6342-B114-2360-D97C8EC808C9}</Project>
       <Name>Unity.XR.Management</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.SpatialTracking.csproj">
-      <Project>{DB20B4A7-37B5-6308-CCB5-EBBCF76B572A}</Project>
+      <Project>{95169622-EF99-E45F-8095-17E6E3495404}</Project>
       <Name>UnityEngine.SpatialTracking</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.AI.Navigation.csproj">
-      <Project>{8D5C526E-1502-C1AA-B7DB-F68931ECAE8F}</Project>
+      <Project>{16C7EE3C-A35D-2FDF-11AB-CCB9C21FC4C6}</Project>
       <Name>Unity.AI.Navigation</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.ForUI.Editor.csproj">
-      <Project>{60427D1C-BC37-DB7B-5E54-7041F65149FC}</Project>
+      <Project>{074218BB-92F5-7421-684D-1183B9A92EA7}</Project>
       <Name>Unity.InputSystem.ForUI.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARSubsystems.Editor.csproj">
-      <Project>{5D1895E2-BEE8-4E01-9DF1-691D8C97AB81}</Project>
+      <Project>{3D85C9E6-A48F-558B-4810-01D6B8BFE9A7}</Project>
       <Name>Unity.XR.ARSubsystems.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj">
-      <Project>{2BB6FEE8-570E-E01C-A5D1-6DC77B25DBE0}</Project>
+      <Project>{7C42151D-927E-ACD9-2E31-3EBCBCA9F60E}</Project>
       <Name>Unity.XR.Interaction.Toolkit.Samples.StarterAssets</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.SettingsProvider.Editor.csproj">
-      <Project>{AC451644-7FF5-79F7-7C1C-CF41239E5CA5}</Project>
+      <Project>{1A81B8C0-61E0-9C95-9711-3360BDB33EE1}</Project>
       <Name>Unity.VisualScripting.SettingsProvider.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.AI.Navigation.Updater.csproj">
-      <Project>{95027E91-E378-8665-F371-8A73F9627D27}</Project>
+      <Project>{248461B9-BCF7-EAB4-86ED-2BDBB6B190B9}</Project>
       <Name>Unity.AI.Navigation.Updater</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Timeline.csproj">
-      <Project>{2322A91C-10B6-45E6-34A7-C28BAB0AC52C}</Project>
+      <Project>{D51A73FF-597D-E8C8-3131-C94E255183D9}</Project>
       <Name>Unity.Timeline</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.AI.Navigation.Editor.csproj">
-      <Project>{FCADAB69-9A5B-9F19-F1E0-C70CFA34A87C}</Project>
+      <Project>{421E92B2-B982-BFFF-AD2E-47720336F2B9}</Project>
       <Name>Unity.AI.Navigation.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.EditorCoroutines.Editor.csproj">
-      <Project>{B9F67D41-3CB7-68CB-C4FB-FD0C2ACB7F12}</Project>
+      <Project>{88BAC4B6-2BE4-FCD8-D4CC-E32FC9C22003}</Project>
       <Name>Unity.EditorCoroutines.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARKit.FaceTracking.csproj">
-      <Project>{AEAF1902-D8AB-DCBB-5082-C46DACDA487B}</Project>
+      <Project>{AAE85162-EDE7-BDBF-48E8-3EC98A6FAE8F}</Project>
       <Name>Unity.XR.ARKit.FaceTracking</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Shared.Editor.csproj">
-      <Project>{2AC3A713-BF77-FABD-2E92-7AE06B0CEDC4}</Project>
+      <Project>{A1C93644-E843-22FE-E269-0C6DD450E97D}</Project>
       <Name>Unity.VisualScripting.Shared.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Searcher.Editor.csproj">
-      <Project>{59B3EEEE-C87F-B05B-1B05-CC9ED6B79F49}</Project>
+      <Project>{79FEA7F3-72CB-F540-53B0-1D6E2D092E39}</Project>
       <Name>Unity.Searcher.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.PlasticSCM.Editor.csproj">
-      <Project>{28B4D507-2D38-F564-2544-13488B28B808}</Project>
+      <Project>{81CA43FC-7718-3B62-853E-698CF083344E}</Project>
       <Name>Unity.PlasticSCM.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.CoreUtils.csproj">
-      <Project>{9D05C365-7381-3C31-5769-75D3113BBF53}</Project>
+      <Project>{B32F39A2-D9CF-8855-EADF-C93E9D720AD9}</Project>
       <Name>Unity.XR.CoreUtils</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Burst.Editor.csproj">
-      <Project>{BBDCF0D9-D100-158F-E099-9C0F5CF93F44}</Project>
+      <Project>{51293F8D-4A5D-BFF2-481A-13482EEEA58B}</Project>
       <Name>Unity.Burst.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARFoundation.VisualScripting.csproj">
-      <Project>{CBB6757E-75A8-120D-EE3B-470BBEC550B1}</Project>
+      <Project>{2D1527CF-F9A4-45F4-8951-904F96B60EA9}</Project>
       <Name>Unity.XR.ARFoundation.VisualScripting</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Core.csproj">
-      <Project>{7B2B1B36-88A1-E817-9DE1-1ABA962ED570}</Project>
+      <Project>{9192494C-2642-7FBA-80F8-F7FCF744E3AA}</Project>
       <Name>Unity.VisualScripting.Core</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Mathematics.Editor.csproj">
-      <Project>{7D4CE99E-926E-DD0C-537E-934222B9F268}</Project>
+      <Project>{791F2BE6-5701-EA5D-F5F1-C13C6D5658AB}</Project>
       <Name>Unity.Mathematics.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARFoundation.Editor.csproj">
-      <Project>{2D67B6E3-E854-5601-9D57-8D15304C0C59}</Project>
+      <Project>{80A81FC4-4A24-CE2E-15F7-B812A16C89D9}</Project>
       <Name>Unity.XR.ARFoundation.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.SpatialTracking.csproj">
-      <Project>{D267F8BC-731D-1723-399B-42936AF168D4}</Project>
+      <Project>{EF65A900-5EF5-7BA0-CD55-9C699A0C0C18}</Project>
       <Name>UnityEditor.SpatialTracking</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARFoundation.csproj">
-      <Project>{31B910E9-4E70-0890-946D-3B3BB87652C6}</Project>
+      <Project>{6994963F-BCD8-6BB3-41B3-1230227A7E7E}</Project>
       <Name>Unity.XR.ARFoundation</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARFoundation.InternalUtils.Editor.csproj">
-      <Project>{C5552B5B-6169-D95B-9F9C-1932EE14CB70}</Project>
+      <Project>{20044DD2-0972-772C-9729-E80A317A3E4E}</Project>
       <Name>Unity.XR.ARFoundation.InternalUtils.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.Analytics.Editor.csproj">
-      <Project>{0F669749-EFF5-07BB-FEA2-7A8606AF6506}</Project>
+      <Project>{F6B11B72-F6B3-D9D4-3DE1-8ECE2CEDCE6C}</Project>
       <Name>Unity.XR.Interaction.Toolkit.Analytics.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Rider.Editor.csproj">
-      <Project>{30101FFE-22D6-B2FF-AC52-3743305485FE}</Project>
+      <Project>{A5EF3AE4-8B8D-CB44-0FE2-53B97A67F0B8}</Project>
       <Name>Unity.Rider.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.AI.Navigation.Editor.ConversionSystem.csproj">
-      <Project>{0A4D1BCF-6ED3-2E0E-98A8-5A906E78CA33}</Project>
+      <Project>{F62174DB-97C9-F130-F757-9A6443E3902E}</Project>
       <Name>Unity.AI.Navigation.Editor.ConversionSystem</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.Analytics.Hooks.Editor.csproj">
-      <Project>{2E9A4C47-6B05-99CD-2901-D5323EBD1AAB}</Project>
+      <Project>{306EA1B6-888A-DB0F-3849-4040DD93F2F7}</Project>
       <Name>Unity.XR.Interaction.Toolkit.Analytics.Hooks.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Flow.csproj">
-      <Project>{1CE23F53-98CA-6A3F-93E9-DB580DA6AEEF}</Project>
+      <Project>{DD93F601-5A26-B9FD-82C7-C7EF02B15911}</Project>
       <Name>Unity.VisualScripting.Flow</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Simulation.Editor.csproj">
-      <Project>{6191C490-6009-CBD2-4C50-8BDC296A784F}</Project>
+      <Project>{526DB756-28FC-E43C-6FA7-21C83BDCD03A}</Project>
       <Name>Unity.XR.Simulation.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.PlasticSCM.Editor.Assistant.csproj">
-      <Project>{A9959D92-91B2-1E19-E40F-EE6029FE7CE8}</Project>
+      <Project>{61DAD96B-E423-9008-47FB-CB3A0916BE97}</Project>
       <Name>Unity.PlasticSCM.Editor.Assistant</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Flow.Editor.csproj">
-      <Project>{27F4E8D0-DDFF-8251-5EAE-A0F2C4DBDC75}</Project>
+      <Project>{7396FF33-6101-5F07-6BE4-EAD9C8D37944}</Project>
       <Name>Unity.VisualScripting.Flow.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.XR.LegacyInputHelpers.csproj">
-      <Project>{DCC4DB10-F9E3-D8FD-464D-5DA772990B31}</Project>
+      <Project>{73C164C6-7315-2587-1C0B-AABE95383608}</Project>
       <Name>UnityEngine.XR.LegacyInputHelpers</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualStudio.Editor.csproj">
-      <Project>{E762C49A-022E-03A4-8A3D-6BF340E53ACF}</Project>
+      <Project>{F3F1CBEB-631E-8AA3-0CE0-A0BFEFF55CF1}</Project>
       <Name>Unity.VisualStudio.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARKit.csproj">
-      <Project>{DC637EB1-F89D-7F67-BEE4-465D2BCFC67E}</Project>
+      <Project>{C07B2B3B-F3C6-0A0B-7A1D-BFBA96AD6FF3}</Project>
       <Name>Unity.XR.ARKit</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARFoundation.VisualScripting.Editor.csproj">
-      <Project>{6C50CBBE-29FC-DEF8-C8F6-BA3BDBC238D6}</Project>
+      <Project>{A1EB6B59-E9EA-DBD3-EF7B-F6E8E706C078}</Project>
       <Name>Unity.XR.ARFoundation.VisualScripting.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.XR.LegacyInputHelpers.csproj">
-      <Project>{7B870DB1-2168-B9AF-3862-63A2EE7DEBE7}</Project>
+      <Project>{0D89A9EB-877D-39B4-6279-B5E6210775D2}</Project>
       <Name>UnityEditor.XR.LegacyInputHelpers</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARFoundation.InternalUtils.csproj">
-      <Project>{8E597740-E92E-281A-7668-BD8750539C24}</Project>
+      <Project>{180223C8-D9D3-B704-DFC5-735062D5FA29}</Project>
       <Name>Unity.XR.ARFoundation.InternalUtils</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Collections.csproj">
-      <Project>{39B3A17C-83B3-652B-C3C5-D2475F9BC731}</Project>
+      <Project>{A9743CF2-0DF7-4FE7-C9F1-DB639206BE7C}</Project>
       <Name>Unity.Collections</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Timeline.Editor.csproj">
-      <Project>{1658ABD7-0496-8F3A-4C82-F49363206ADC}</Project>
+      <Project>{F7B3A1BD-9E68-1A2E-1C9B-2CC2086D31F9}</Project>
       <Name>Unity.Timeline.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.State.Editor.csproj">
-      <Project>{9CEE5A30-4CBB-45F8-3822-B5F5D5C0FC69}</Project>
+      <Project>{0B431942-5451-800B-BFBB-A7FC5647AED5}</Project>
       <Name>Unity.VisualScripting.State.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Mathematics.csproj">
-      <Project>{3C783833-EECF-A97E-D0E0-D7446E246D98}</Project>
+      <Project>{5E753EB1-4BA1-FF9B-3603-8CE611100498}</Project>
       <Name>Unity.Mathematics</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARKit.Editor.csproj">
-      <Project>{B8164CD7-C156-FEF5-D19B-DD47969D3A54}</Project>
+      <Project>{81FB7F8A-D9BA-0452-347E-7A5C901824C4}</Project>
       <Name>Unity.XR.ARKit.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.ForUI.csproj">
-      <Project>{FDD29808-745C-69D9-FCA7-8808B0AEE271}</Project>
+      <Project>{768B2059-0185-5F13-1AF5-61A889A8AE1C}</Project>
       <Name>Unity.InputSystem.ForUI</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.Editor.csproj">
-      <Project>{2B0436A6-2220-DA15-4F4D-7958A63A3D9A}</Project>
+      <Project>{5D8FC0F4-8E13-D86F-CB52-CB4869119394}</Project>
       <Name>Unity.XR.Interaction.Toolkit.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Burst.csproj">
-      <Project>{553DC296-FA8A-1B92-E418-5EA6BF9AF3D7}</Project>
+      <Project>{19189FA9-BAB6-0D5B-9B34-8012EF215598}</Project>
       <Name>Unity.Burst</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Core.Editor.csproj">
-      <Project>{77A7D165-21AF-5054-1548-2B375CEE23B2}</Project>
+      <Project>{DEF1884B-E1C5-3D5E-F695-583FA76DDCB5}</Project>
       <Name>Unity.VisualScripting.Core.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.csproj">
-      <Project>{1361803B-D36C-6058-FAAE-4886209C52E2}</Project>
+      <Project>{C5547763-50D4-9769-C6F7-BA5174CAF205}</Project>
       <Name>Unity.XR.Interaction.Toolkit</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Management.Editor.csproj">
-      <Project>{530485AF-0D27-44EB-B81F-6CB16CFED63C}</Project>
+      <Project>{2646F05D-05F0-C208-5059-9ACA8543A125}</Project>
       <Name>Unity.XR.Management.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.State.csproj">
-      <Project>{6FE1308C-82DB-4B69-A917-108AF831FEB0}</Project>
+      <Project>{F774E2EE-3423-AD78-993E-65C487358EC3}</Project>
       <Name>Unity.VisualScripting.State</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Simulation.csproj">
-      <Project>{5CC1D8BD-EA1F-937E-3AB8-402F311F61FF}</Project>
+      <Project>{018922A5-BE9E-FADA-4EEB-5E5FF8FE72C4}</Project>
       <Name>Unity.XR.Simulation</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj">
-      <Project>{3A2D1C6C-DE8B-5A56-55FE-3D39FEC968BC}</Project>
+      <Project>{5EABD14E-873F-A9F0-CFFF-2A60973DD08C}</Project>
       <Name>Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Collections.Editor.csproj">
-      <Project>{B0B6FA05-265D-0E3A-060C-5E05C7314A34}</Project>
+      <Project>{B58A5E4D-C5D5-B861-6059-3BD13B7206FC}</Project>
       <Name>Unity.Collections.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARCore.csproj">
-      <Project>{6A602DEB-B83B-186A-2C19-DC590AEFDB53}</Project>
+      <Project>{4E8B3079-7CF3-5975-FA04-5BB227447D97}</Project>
       <Name>Unity.XR.ARCore</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{BEC04425-2730-7F64-5E46-C42A792242E3}</Project>
+      <Project>{241059C2-3938-3848-3B40-9CFEE666F43E}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARSubsystems.csproj">
-      <Project>{21CC62D2-6349-236D-C67B-AEAE29C7161E}</Project>
+      <Project>{D6F7977F-2FAB-A4A2-6255-DD382BF08D7A}</Project>
       <Name>Unity.XR.ARSubsystems</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.ARCore.Editor.csproj">
-      <Project>{692B0353-1B2D-6332-DC8D-0E3833F9B2F7}</Project>
+      <Project>{A0997F0F-8CF8-B492-4001-6E55AC6BCF2B}</Project>
       <Name>Unity.XR.ARCore.Editor</Name>
     </ProjectReference>
   </ItemGroup>
